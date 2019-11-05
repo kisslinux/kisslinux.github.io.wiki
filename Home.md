@@ -1,1 +1,3 @@
-Welcome to the website wiki!
+# Wiki
+
+Welcome to the KISS Wiki.
